@@ -14,16 +14,16 @@ set -eu
 pin=$1
 find . \( -name '*.expected.ts' -o -name '*.expected.out' \) ! -name '*.lint.expected.out' ! -path './errors/*' |
 	sed 's|^\./||' | LC_ALL=C sort | {
-	status=0
-	while IFS= read -r f; do
-		n=$(grep -ow unknown "$f" | wc -l | tr -d ' ')
-		[ "$n" -eq 0 ] && continue
-		echo "$f $n"
-		pinned=$(awk -v f="$f" '$1 == f { print $2 }' "$pin")
-		if [ "$n" -gt "${pinned:-0}" ]; then
-			echo "$f: $n occurrences of unknown, more than the ${pinned:-0} that $pin allows" >&2
-			status=1
-		fi
-	done
-	exit $status
-}
+		status=0
+		while IFS= read -r f; do
+			n=$(grep -ow unknown "$f" | wc -l | tr -d ' ')
+			[ "$n" -eq 0 ] && continue
+			echo "$f $n"
+			pinned=$(awk -v f="$f" '$1 == f { print $2 }' "$pin")
+			if [ "$n" -gt "${pinned:-0}" ]; then
+				echo "$f: $n occurrences of unknown, more than the ${pinned:-0} that $pin allows" >&2
+				status=1
+			fi
+		done
+		exit $status
+	}
