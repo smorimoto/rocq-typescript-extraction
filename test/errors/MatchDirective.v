@@ -22,7 +22,7 @@ Redirect "MatchDirective5" Fail TypeScript Recursive Extraction pred.
 TypeScript Extract Match nat => [ "$0 === 0" ] [ "$0 > 0" "($0 - 1" ].
 Redirect "MatchDirective6" Fail TypeScript Recursive Extraction pred.
 TypeScript Extract Match nat => [ "$0 === 0" ] [ "$0 > 0" "$0 - 1" ].
-TypeScript Recursive Extraction pred.
+Redirect "MatchDirectivePred" TypeScript Recursive Extraction pred.
 
 Definition get (o : option nat) : nat := match o with Some n => n | None => 0 end.
 TypeScript Extract Match option => [ "$0 !== undefined" "$0" ] [ "$0 === undefined" ].

@@ -20,6 +20,7 @@ Definition first (a : array int) : int := PrimArray.get a 0.
 Record cell := { count : int; label : string }.
 Definition three : cell := {| count := 3; label := "three"%pstring |}.
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "primitive-types.ts"
   answer half hello digits wrap nested plus_seven first three.
 

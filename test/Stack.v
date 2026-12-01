@@ -179,6 +179,7 @@ Definition drop_local_closure (n x : nat) : nat :=
     match n with O => O | S m => loop m 0 (fun _ => x) end
   in loop n x (fun _ => x).
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "stack.ts"
   size mirror app weigh count_from walk compose_n ev od up_even up_odd mod3_0 mod3_1
   mod3_2 local_parity map_nat fold_tree rose_size forest_size rose_sum forest_sum

@@ -32,4 +32,5 @@ Definition wrap_boom (c : color) : nat * stream :=
 
 Definition force (s : stream) : nat := match s with Cons h _ => h end.
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "local-cofix.ts" local_cofix wrap wrap_boom force.

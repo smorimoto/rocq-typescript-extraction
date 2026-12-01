@@ -1,0 +1,1 @@
+export const inherited = (x: bigint): bigint => Earlier$offset(x);

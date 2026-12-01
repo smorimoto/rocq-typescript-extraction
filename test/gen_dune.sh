@@ -17,10 +17,21 @@ for v in *.v; do
 		theories="$theories Stdlib"
 	fi
 	set -- "$@" "$file.ts"
+	outputs=$file.ts
+	if [ -f "$name.expected.out" ]; then
+		outputs="$outputs $name.out"
+		cat <<STANZA
+(rule
+ (alias runtest)
+ (action
+  (diff $name.expected.out $name.out)))
+
+STANZA
+	fi
 	cat <<STANZA
 (rocq.extraction
  (prelude $name)
- (extracted_files $file.ts)
+ (extracted_files $outputs)
  (theories $theories))
 
 (rule

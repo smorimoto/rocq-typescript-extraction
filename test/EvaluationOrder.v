@@ -63,6 +63,7 @@ Definition from_tok (n : nat) (t : tok) (c : color) : nat :=
              | C => let k := boom 0 in k
              end).
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "evaluation-order.ts"
   strict_branch in_lambda in_branch partial_boom partial_ok two classify top_safe
   shadow later force lazy_let from_tok.

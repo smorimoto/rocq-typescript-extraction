@@ -31,7 +31,7 @@ Definition divide := Integers.div.
 
 (* A temporary inheritance must not prevent the next command from using
    the latest mapping of the original. *)
-TypeScript Extraction inherited.
+Redirect "InheritedConstants" TypeScript Extraction inherited.
 Extract Constant Source.offset => "((n: bigint): bigint => n + 4n)".
 
 TypeScript Extraction "inherited-constants.ts"

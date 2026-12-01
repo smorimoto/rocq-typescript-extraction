@@ -37,5 +37,6 @@ Definition scrambled (n : nat) : nat :=
 Definition bucket (n : nat) : nat :=
   let w := match n with 0 => 1 | S k => k + k end in w + w.
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "short-circuit.ts"
   behind_and behind_and_stmt guard pick_pos scrambled bucket.

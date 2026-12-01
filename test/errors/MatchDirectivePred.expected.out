@@ -1,0 +1,9 @@
+export const pred = (n: number): number => {
+  if (n === 0) {
+    return 0;
+  }
+
+  const p: number = n - 1;
+
+  return p;
+};

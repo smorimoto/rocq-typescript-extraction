@@ -16,6 +16,7 @@
 (rule
  (deps
   gen_dune.sh
+  (glob_files *.expected.out)
   (glob_files *.v))
  (action
   (with-stdout-to

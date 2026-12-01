@@ -136,6 +136,7 @@ Definition grammar_flag (n : nat) (enabled : bool) : bool :=
   Applied.get Sample.Flag_rule n enabled.
 Definition grammar_empty : unit := Applied.get Sample.Empty_rule.
 
+#[warnings="-typescript-extraction-unchecked-casts"]
 TypeScript Extraction "curried-type-family.ts"
   keep_action select selected run_number run_flag no_inputs
   use_consumer higher_rank_result

@@ -13,4 +13,5 @@ Parameter oracle : nat -> nat.
 
 Definition ask (n : nat) : nat := oracle (S n).
 
+#[warnings="-extraction-axiom-to-realize"]
 TypeScript Extraction "absurd.ts" head ask.

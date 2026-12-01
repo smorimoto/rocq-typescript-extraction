@@ -85,7 +85,8 @@
   MatchDirective4.out
   MatchDirective5.out
   MatchDirective6.out
-  MatchDirective7.out)
+  MatchDirective7.out
+  MatchDirectivePred.out)
  (flags
   (:standard -test-mode))
  (theories TypeScriptExtraction))
@@ -100,7 +101,8 @@
    (diff MatchDirective4.expected.out MatchDirective4.out)
    (diff MatchDirective5.expected.out MatchDirective5.out)
    (diff MatchDirective6.expected.out MatchDirective6.out)
-   (diff MatchDirective7.expected.out MatchDirective7.out))))
+   (diff MatchDirective7.expected.out MatchDirective7.out)
+   (diff MatchDirectivePred.expected.out MatchDirectivePred.out))))
 
 (rocq.extraction
  (prelude Existential)

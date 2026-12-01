@@ -748,9 +748,14 @@
  (action
   (run sh %{dep:no_assertions.sh} %{dep:inductive-result.ts})))
 
+(rule
+ (alias runtest)
+ (action
+  (diff InheritedConstants.expected.out InheritedConstants.out)))
+
 (rocq.extraction
  (prelude InheritedConstants)
- (extracted_files inherited-constants.ts)
+ (extracted_files inherited-constants.ts InheritedConstants.out)
  (theories TypeScriptExtraction))
 
 (rule

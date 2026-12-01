@@ -37,5 +37,6 @@ Proof. exact nat. Qed.
 
 Definition reveal (s : secret) : list secret := cons s nil.
 
+#[warnings="-extraction-axiom-to-realize,-extraction-opaque-as-axiom"]
 TypeScript Extraction "axioms.ts"
   roundtrip make_key key_id boxed wrap size lookup retag wide dup tokens reveal.
