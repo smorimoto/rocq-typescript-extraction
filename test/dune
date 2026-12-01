@@ -6,11 +6,11 @@
 (include cram.dune)
 
 (cram
- (applies_to no_assertions)
+ (applies_to no_assertions.t)
  (deps no_assertions.sh))
 
 (cram
- (applies_to gen-dune)
+ (applies_to gen-dune.t)
  (deps gen-dune.ts compcert/gen-dune.ts ../bench/fiat-crypto/gen-dune.ts))
 
 (rule

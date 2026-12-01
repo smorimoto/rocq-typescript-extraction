@@ -78,7 +78,7 @@
   (diff ../../submodules/compcert.dune compcert.dune.gen)))
 
 (cram
- (applies_to reference)
+ (applies_to reference.t)
  (deps
   reference-observations.ts
   reference.ts

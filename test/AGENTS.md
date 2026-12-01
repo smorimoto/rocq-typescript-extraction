@@ -8,7 +8,7 @@
 opam exec -- dune runtest test/type-unification test/printing test/miniml   # OCaml expect tests, no Rocq
 opam exec -- dune build @test/runtest          # regenerate tests.dune and every golden
 opam exec -- dune build @test/output-tests     # every root Cram transcript
-opam exec -- dune build @test/exports          # one transcript, by stem
+opam exec -- dune build @test/exports.t        # one Cram transcript
 opam exec -- dune promote test/exports.t       # accept a reviewed transcript
 opam exec -- dune build @test/runtime          # stage extracted modules for Bun
 bun test _build/default/test/compcert          # one Bun directory, from the build tree

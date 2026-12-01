@@ -37,7 +37,7 @@ Use [Dune Cram tests](https://dune.readthedocs.io/en/stable/reference/cram.html)
 
 Use `print` from [observe.ts](test/observe.ts) for values. It preserves distinctions such as bigint, `undefined`, sparse arrays, `NaN`, and negative zero. When an example compares two computed values, print both as `{ actual, expected }` so the transcript retains both observations and both typed call sites. Register each transcript's driver and transitive file dependencies in [test/cram.dune](test/cram.dune), or in the local `dune` file for a command test. Cram runs in a sandbox, so undeclared dependencies are unavailable.
 
-Run the output examples with `opam exec -- dune build @test/output-tests`, or one transcript with `opam exec -- dune build @test/exports`. Review a changed transcript and accept it with `opam exec -- dune promote test/exports.t`, then rerun it. Normal test runs do not update expectations.
+Run the output examples with `opam exec -- dune build @test/output-tests`, or one transcript with `opam exec -- dune build @test/exports.t`. Review a changed transcript and accept it with `opam exec -- dune promote test/exports.t`, then rerun it. Normal test runs do not update expectations.
 
 Keep Bun tests for reference identity, mutation and persistence, exception and callback timing, deep-stack behavior, and property or differential checks over many inputs. Keep all the operations of a stateful scenario together. A callback, a type annotation, or a computed expected value alone does not require a Bun test. The existing JavaScript runtime still executes every migrated extraction example; `ppx_expect` tests exercise the OCaml backend APIs directly.
 

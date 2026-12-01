@@ -1,5 +1,5 @@
 (cram
- (applies_to aliased-applications)
+ (applies_to aliased-applications.t)
  (alias output-tests)
  (deps
   aliased-applications.cases.ts
@@ -7,7 +7,7 @@
   observe.ts))
 
 (cram
- (applies_to aliases)
+ (applies_to aliases.t)
  (alias output-tests)
  (deps
   aliases.cases.ts
@@ -15,7 +15,7 @@
   observe.ts))
 
 (cram
- (applies_to applications)
+ (applies_to applications.t)
  (alias output-tests)
  (deps
   applications.cases.ts
@@ -23,7 +23,7 @@
   observe.ts))
 
 (cram
- (applies_to applied-module-type)
+ (applies_to applied-module-type.t)
  (alias output-tests)
  (deps
   applied-module-type.cases.ts
@@ -31,7 +31,7 @@
   observe.ts))
 
 (cram
- (applies_to applied-through)
+ (applies_to applied-through.t)
  (alias output-tests)
  (deps
   applied-through.cases.ts
@@ -39,7 +39,7 @@
   observe.ts))
 
 (cram
- (applies_to applied-to-alias)
+ (applies_to applied-to-alias.t)
  (alias output-tests)
  (deps
   applied-to-alias.cases.ts
@@ -47,7 +47,7 @@
   observe.ts))
 
 (cram
- (applies_to arrays)
+ (applies_to arrays.t)
  (alias output-tests)
  (deps
   arrays.cases.ts
@@ -55,7 +55,7 @@
   observe.ts))
 
 (cram
- (applies_to big-int-accumulators)
+ (applies_to big-int-accumulators.t)
  (alias output-tests)
  (deps
   big-int-accumulators.cases.ts
@@ -65,7 +65,7 @@
   support.ts))
 
 (cram
- (applies_to big-int-preset)
+ (applies_to big-int-preset.t)
  (alias output-tests)
  (deps
   big-int-preset.cases.ts
@@ -73,7 +73,7 @@
   observe.ts))
 
 (cram
- (applies_to big-nats)
+ (applies_to big-nats.t)
  (alias output-tests)
  (deps
   big-nats.cases.ts
@@ -81,7 +81,7 @@
   observe.ts))
 
 (cram
- (applies_to bodies)
+ (applies_to bodies.t)
  (alias output-tests)
  (deps
   bodies.cases.ts
@@ -89,7 +89,7 @@
   observe.ts))
 
 (cram
- (applies_to body-directives)
+ (applies_to body-directives.t)
  (alias output-tests)
  (deps
   body-directives.cases.ts
@@ -97,7 +97,7 @@
   observe.ts))
 
 (cram
- (applies_to body-statements)
+ (applies_to body-statements.t)
  (alias output-tests)
  (deps
   body-statements.cases.ts
@@ -105,7 +105,7 @@
   observe.ts))
 
 (cram
- (applies_to booleans)
+ (applies_to booleans.t)
  (alias output-tests)
  (deps
   booleans.cases.ts
@@ -113,7 +113,7 @@
   observe.ts))
 
 (cram
- (applies_to casts)
+ (applies_to casts.t)
  (alias output-tests)
  (deps
   casts.cases.ts
@@ -121,7 +121,7 @@
   observe.ts))
 
 (cram
- (applies_to coinductive-include)
+ (applies_to coinductive-include.t)
  (alias output-tests)
  (deps
   coinductive-include.cases.ts
@@ -129,7 +129,7 @@
   observe.ts))
 
 (cram
- (applies_to constructor-scope)
+ (applies_to constructor-scope.t)
  (alias output-tests)
  (deps
   constructor-scope.cases.ts
@@ -137,7 +137,7 @@
   observe.ts))
 
 (cram
- (applies_to constructors)
+ (applies_to constructors.t)
  (alias output-tests)
  (deps
   constructors.cases.ts
@@ -145,7 +145,7 @@
   observe.ts))
 
 (cram
- (applies_to curried-calls)
+ (applies_to curried-calls.t)
  (alias output-tests)
  (deps
   curried-calls.cases.ts
@@ -153,7 +153,7 @@
   observe.ts))
 
 (cram
- (applies_to curried-type-family)
+ (applies_to curried-type-family.t)
  (alias output-tests)
  (deps
   curried-type-family.cases.ts
@@ -161,7 +161,7 @@
   observe.ts))
 
 (cram
- (applies_to currying)
+ (applies_to currying.t)
  (alias output-tests)
  (deps
   currying.cases.ts
@@ -170,7 +170,7 @@
   support.ts))
 
 (cram
- (applies_to customs)
+ (applies_to customs.t)
  (alias output-tests)
  (deps
   customs.cases.ts
@@ -179,7 +179,7 @@
   support.ts))
 
 (cram
- (applies_to dependent)
+ (applies_to dependent.t)
  (alias output-tests)
  (deps
   dependent.cases.ts
@@ -187,7 +187,7 @@
   observe.ts))
 
 (cram
- (applies_to erased)
+ (applies_to erased.t)
  (alias output-tests)
  (deps
   erased.cases.ts
@@ -196,7 +196,7 @@
   support.ts))
 
 (cram
- (applies_to evaluation-order)
+ (applies_to evaluation-order.t)
  (alias output-tests)
  (deps
   evaluation-order.cases.ts
@@ -205,7 +205,7 @@
   support.ts))
 
 (cram
- (applies_to exported-application)
+ (applies_to exported-application.t)
  (alias output-tests)
  (deps
   exported-application.cases.ts
@@ -213,7 +213,7 @@
   observe.ts))
 
 (cram
- (applies_to exports)
+ (applies_to exports.t)
  (alias output-tests)
  (deps
   exports.cases.ts
@@ -221,7 +221,7 @@
   observe.ts))
 
 (cram
- (applies_to field-clash)
+ (applies_to field-clash.t)
  (alias output-tests)
  (deps
   field-clash.cases.ts
@@ -229,7 +229,7 @@
   observe.ts))
 
 (cram
- (applies_to floats)
+ (applies_to floats.t)
  (alias output-tests)
  (deps
   floats.cases.ts
@@ -237,7 +237,7 @@
   observe.ts))
 
 (cram
- (applies_to forests)
+ (applies_to forests.t)
  (alias output-tests)
  (deps
   forests.cases.ts
@@ -245,7 +245,7 @@
   observe.ts))
 
 (cram
- (applies_to functor-as-module)
+ (applies_to functor-as-module.t)
  (alias output-tests)
  (deps
   functor-as-module.cases.ts
@@ -253,7 +253,7 @@
   observe.ts))
 
 (cram
- (applies_to functor-dep)
+ (applies_to functor-dep.t)
  (alias output-tests)
  (deps
   functor-dep.cases.ts
@@ -261,7 +261,7 @@
   observe.ts))
 
 (cram
- (applies_to functor-param-t)
+ (applies_to functor-param-t.t)
  (alias output-tests)
  (deps
   functor-param-t.cases.ts
@@ -269,7 +269,7 @@
   observe.ts))
 
 (cram
- (applies_to functor-signature-result)
+ (applies_to functor-signature-result.t)
  (alias output-tests)
  (deps
   functor-signature-result.cases.ts
@@ -277,7 +277,7 @@
   observe.ts))
 
 (cram
- (applies_to functorial-module-type)
+ (applies_to functorial-module-type.t)
  (alias output-tests)
  (deps
   functorial-module-type.cases.ts
@@ -285,7 +285,7 @@
   observe.ts))
 
 (cram
- (applies_to functorial-type-applied)
+ (applies_to functorial-type-applied.t)
  (alias output-tests)
  (deps
   functorial-type-applied.cases.ts
@@ -293,7 +293,7 @@
   observe.ts))
 
 (cram
- (applies_to functors)
+ (applies_to functors.t)
  (alias output-tests)
  (deps
   functors.cases.ts
@@ -302,7 +302,7 @@
   support.ts))
 
 (cram
- (applies_to handlers)
+ (applies_to handlers.t)
  (alias output-tests)
  (deps
   handlers.cases.ts
@@ -311,7 +311,7 @@
   support.ts))
 
 (cram
- (applies_to higher-kinded)
+ (applies_to higher-kinded.t)
  (alias output-tests)
  (deps
   higher-kinded.cases.ts
@@ -319,7 +319,7 @@
   observe.ts))
 
 (cram
- (applies_to higher-order)
+ (applies_to higher-order.t)
  (alias output-tests)
  (deps
   higher-order.cases.ts
@@ -327,7 +327,7 @@
   observe.ts))
 
 (cram
- (applies_to hoisted)
+ (applies_to hoisted.t)
  (alias output-tests)
  (deps
   hoisted.cases.ts
@@ -335,7 +335,7 @@
   observe.ts))
 
 (cram
- (applies_to ignored-element)
+ (applies_to ignored-element.t)
  (alias output-tests)
  (deps
   ignored-element.cases.ts
@@ -343,7 +343,7 @@
   observe.ts))
 
 (cram
- (applies_to inductive-result)
+ (applies_to inductive-result.t)
  (alias output-tests)
  (deps
   inductive-result.cases.ts
@@ -351,7 +351,7 @@
   observe.ts))
 
 (cram
- (applies_to inherited-constants)
+ (applies_to inherited-constants.t)
  (alias output-tests)
  (deps
   inherited-constants.cases.ts
@@ -359,7 +359,7 @@
   observe.ts))
 
 (cram
- (applies_to inline-matches)
+ (applies_to inline-matches.t)
  (alias output-tests)
  (deps
   inline-matches.cases.ts
@@ -367,7 +367,7 @@
   observe.ts))
 
 (cram
- (applies_to inline-signature)
+ (applies_to inline-signature.t)
  (alias output-tests)
  (deps
   inline-signature.cases.ts
@@ -375,7 +375,7 @@
   observe.ts))
 
 (cram
- (applies_to inline-statements)
+ (applies_to inline-statements.t)
  (alias output-tests)
  (deps
   inline-statements.cases.ts
@@ -383,7 +383,7 @@
   observe.ts))
 
 (cram
- (applies_to int63)
+ (applies_to int63.t)
  (alias output-tests)
  (deps
   int63.cases.ts
@@ -391,7 +391,7 @@
   observe.ts))
 
 (cram
- (applies_to known-custom)
+ (applies_to known-custom.t)
  (alias output-tests)
  (deps
   known-custom.cases.ts
@@ -400,7 +400,7 @@
   support.ts))
 
 (cram
- (applies_to layout)
+ (applies_to layout.t)
  (alias output-tests)
  (deps
   layout.cases.ts
@@ -409,7 +409,7 @@
   support.ts))
 
 (cram
- (applies_to left-out)
+ (applies_to left-out.t)
  (alias output-tests)
  (deps
   left-out.cases.ts
@@ -417,7 +417,7 @@
   observe.ts))
 
 (cram
- (applies_to let-poly)
+ (applies_to let-poly.t)
  (alias output-tests)
  (deps
   let-poly.cases.ts
@@ -426,7 +426,7 @@
   support.ts))
 
 (cram
- (applies_to lets)
+ (applies_to lets.t)
  (alias output-tests)
  (deps
   lets.cases.ts
@@ -435,7 +435,7 @@
   support.ts))
 
 (cram
- (applies_to lifting)
+ (applies_to lifting.t)
  (alias output-tests)
  (deps
   lifting.cases.ts
@@ -443,7 +443,7 @@
   observe.ts))
 
 (cram
- (applies_to lists)
+ (applies_to lists.t)
  (alias output-tests)
  (deps
   lists.cases.ts
@@ -452,7 +452,7 @@
   support.ts))
 
 (cram
- (applies_to local-cofix)
+ (applies_to local-cofix.t)
  (alias output-tests)
  (deps
   local-cofix.cases.ts
@@ -461,7 +461,7 @@
   support.ts))
 
 (cram
- (applies_to loops)
+ (applies_to loops.t)
  (alias output-tests)
  (deps
   loops.cases.ts
@@ -469,7 +469,7 @@
   observe.ts))
 
 (cram
- (applies_to mapped-types)
+ (applies_to mapped-types.t)
  (alias output-tests)
  (deps
   mapped-types.cases.ts
@@ -482,7 +482,7 @@
   separate-shapes/separate-shapes.ts))
 
 (cram
- (applies_to member-ctor-clash-poly)
+ (applies_to member-ctor-clash-poly.t)
  (alias output-tests)
  (deps
   member-ctor-clash-poly.cases.ts
@@ -490,7 +490,7 @@
   observe.ts))
 
 (cram
- (applies_to member-ctor-clash)
+ (applies_to member-ctor-clash.t)
  (alias output-tests)
  (deps
   member-ctor-clash.cases.ts
@@ -498,7 +498,7 @@
   observe.ts))
 
 (cram
- (applies_to method-member)
+ (applies_to method-member.t)
  (alias output-tests)
  (deps
   method-member.cases.ts
@@ -507,7 +507,7 @@
   support.ts))
 
 (cram
- (applies_to method-through-application)
+ (applies_to method-through-application.t)
  (alias output-tests)
  (deps
   method-through-application.cases.ts
@@ -516,7 +516,7 @@
   support.ts))
 
 (cram
- (applies_to modules)
+ (applies_to modules.t)
  (alias output-tests)
  (deps
   modules.cases.ts
@@ -525,7 +525,7 @@
   support.ts))
 
 (cram
- (applies_to monoid)
+ (applies_to monoid.t)
  (alias output-tests)
  (deps
   monoid.cases.ts
@@ -533,7 +533,7 @@
   observe.ts))
 
 (cram
- (applies_to naming)
+ (applies_to naming.t)
  (alias output-tests)
  (deps
   naming.cases.ts
@@ -542,7 +542,7 @@
   support.ts))
 
 (cram
- (applies_to narrowing-shapes)
+ (applies_to narrowing-shapes.t)
  (alias output-tests)
  (deps
   narrowing-shapes.cases.ts
@@ -550,7 +550,7 @@
   observe.ts))
 
 (cram
- (applies_to narrowing)
+ (applies_to narrowing.t)
  (alias output-tests)
  (deps
   narrowing.cases.ts
@@ -559,7 +559,7 @@
   support.ts))
 
 (cram
- (applies_to nat-primitives)
+ (applies_to nat-primitives.t)
  (alias output-tests)
  (deps
   nat-primitives.cases.ts
@@ -567,7 +567,7 @@
   observe.ts))
 
 (cram
- (applies_to nested-alias)
+ (applies_to nested-alias.t)
  (alias output-tests)
  (deps
   nested-alias.cases.ts
@@ -576,7 +576,7 @@
   support.ts))
 
 (cram
- (applies_to nested-checked-alias)
+ (applies_to nested-checked-alias.t)
  (alias output-tests)
  (deps
   nested-checked-alias.cases.ts
@@ -584,7 +584,7 @@
   observe.ts))
 
 (cram
- (applies_to nested-constructor-inference)
+ (applies_to nested-constructor-inference.t)
  (alias output-tests)
  (deps
   nested-constructor-inference.cases.ts
@@ -592,7 +592,7 @@
   observe.ts))
 
 (cram
- (applies_to nested-type-dependencies)
+ (applies_to nested-type-dependencies.t)
  (alias output-tests)
  (deps
   nested-type-dependencies.cases.ts
@@ -600,7 +600,7 @@
   observe.ts))
 
 (cram
- (applies_to nested)
+ (applies_to nested.t)
  (alias output-tests)
  (deps
   nested.cases.ts
@@ -608,7 +608,7 @@
   observe.ts))
 
 (cram
- (applies_to number-preset)
+ (applies_to number-preset.t)
  (alias output-tests)
  (deps
   number-preset.cases.ts
@@ -616,7 +616,7 @@
   observe.ts))
 
 (cram
- (applies_to numeric-constants)
+ (applies_to numeric-constants.t)
  (alias output-tests)
  (deps
   numeric-constants-number.ts
@@ -625,7 +625,7 @@
   observe.ts))
 
 (cram
- (applies_to order-tactics)
+ (applies_to order-tactics.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -633,7 +633,7 @@
   order-tactics.ts))
 
 (cram
- (applies_to partial-application-captures)
+ (applies_to partial-application-captures.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -641,7 +641,7 @@
   partial-application-captures.ts))
 
 (cram
- (applies_to placed)
+ (applies_to placed.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -652,7 +652,7 @@
   separate-placed/separate-placed.ts))
 
 (cram
- (applies_to plain-nest)
+ (applies_to plain-nest.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -664,7 +664,7 @@
   separate-plain/separate-plain.ts))
 
 (cram
- (applies_to presets)
+ (applies_to presets.t)
  (alias output-tests)
  (deps
   big-int-number.ts
@@ -673,7 +673,7 @@
   presets.cases.ts))
 
 (cram
- (applies_to primitive-types)
+ (applies_to primitive-types.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -681,7 +681,7 @@
   primitive-types.ts))
 
 (cram
- (applies_to primitives)
+ (applies_to primitives.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -689,7 +689,7 @@
   primitives.ts))
 
 (cram
- (applies_to rank-two)
+ (applies_to rank-two.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -697,7 +697,7 @@
   rank-two.ts))
 
 (cram
- (applies_to realisers)
+ (applies_to realisers.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -705,7 +705,7 @@
   realisers.ts))
 
 (cram
- (applies_to recovered-alias)
+ (applies_to recovered-alias.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -713,7 +713,7 @@
   recovered-alias.ts))
 
 (cram
- (applies_to runtime-bench)
+ (applies_to runtime-bench.t)
  (alias output-tests)
  (deps
   ../bench/runtime.support.ts
@@ -722,7 +722,7 @@
   runtime-bench.cases.ts))
 
 (cram
- (applies_to sample)
+ (applies_to sample.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -731,7 +731,7 @@
   support.ts))
 
 (cram
- (applies_to sealed-param-alias)
+ (applies_to sealed-param-alias.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -739,7 +739,7 @@
   sealed-param-alias.ts))
 
 (cram
- (applies_to sealed-solvers)
+ (applies_to sealed-solvers.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -752,7 +752,7 @@
   separate-sealed/solvers.ts))
 
 (cram
- (applies_to sealed)
+ (applies_to sealed.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -760,7 +760,7 @@
   sealed.ts))
 
 (cram
- (applies_to shadow)
+ (applies_to shadow.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -768,7 +768,7 @@
   shadow.ts))
 
 (cram
- (applies_to shape-names)
+ (applies_to shape-names.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -777,7 +777,7 @@
   support.ts))
 
 (cram
- (applies_to short-circuit)
+ (applies_to short-circuit.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -785,7 +785,7 @@
   short-circuit.ts))
 
 (cram
- (applies_to signature-rename)
+ (applies_to signature-rename.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -794,7 +794,7 @@
   support.ts))
 
 (cram
- (applies_to signatures)
+ (applies_to signatures.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -802,7 +802,7 @@
   signatures.ts))
 
 (cram
- (applies_to statements)
+ (applies_to statements.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -811,7 +811,7 @@
   support.ts))
 
 (cram
- (applies_to streams)
+ (applies_to streams.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -820,7 +820,7 @@
   support.ts))
 
 (cram
- (applies_to strings)
+ (applies_to strings.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -828,7 +828,7 @@
   strings.ts))
 
 (cram
- (applies_to three-way)
+ (applies_to three-way.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -836,7 +836,7 @@
   three-way.ts))
 
 (cram
- (applies_to type-exports)
+ (applies_to type-exports.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -845,7 +845,7 @@
   type-exports.ts))
 
 (cram
- (applies_to type-fixpoint)
+ (applies_to type-fixpoint.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -853,7 +853,7 @@
   type-fixpoint.ts))
 
 (cram
- (applies_to unknown)
+ (applies_to unknown.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -862,7 +862,7 @@
   unknown.ts))
 
 (cram
- (applies_to unliftable)
+ (applies_to unliftable.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -870,7 +870,7 @@
   unliftable.ts))
 
 (cram
- (applies_to with)
+ (applies_to with.t)
  (alias output-tests)
  (deps
   observe.ts
@@ -879,7 +879,7 @@
 
 (subdir bin-nums
  (cram
-  (applies_to bin-nums)
+  (applies_to bin-nums.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -889,7 +889,7 @@
 
 (subdir compcert
  (cram
-  (applies_to memory)
+  (applies_to memory.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -899,7 +899,7 @@
    typing.ts))
 
  (cram
-  (applies_to typing)
+  (applies_to typing.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -909,7 +909,7 @@
 
 (subdir docs
  (cram
-  (applies_to loop)
+  (applies_to loop.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -917,7 +917,7 @@
    loop.ts))
 
  (cram
-  (applies_to point)
+  (applies_to point.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -925,7 +925,7 @@
    point.ts))
 
  (cram
-  (applies_to tree)
+  (applies_to tree.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -934,7 +934,7 @@
 
 (subdir miniml
  (cram
-  (applies_to tuples)
+  (applies_to tuples.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -943,7 +943,7 @@
 
 (subdir monolithic-mentions
  (cram
-  (applies_to monolithic-mentions)
+  (applies_to monolithic-mentions.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -952,7 +952,7 @@
 
 (subdir reconstructed-dependencies
  (cram
-  (applies_to dependencies)
+  (applies_to dependencies.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -963,7 +963,7 @@
 
 (subdir separate-aliases
  (cram
-  (applies_to separate-aliases)
+  (applies_to separate-aliases.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -975,7 +975,7 @@
 
 (subdir separate-applied
  (cram
-  (applies_to separate-applied)
+  (applies_to separate-applied.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -988,7 +988,7 @@
 
 (subdir separate-as-module
  (cram
-  (applies_to separate-as-module)
+  (applies_to separate-as-module.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1000,7 +1000,7 @@
 
 (subdir separate-bigint
  (cram
-  (applies_to separate-big-int)
+  (applies_to separate-big-int.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1012,7 +1012,7 @@
 
 (subdir separate-dependent
  (cram
-  (applies_to separate-dependent)
+  (applies_to separate-dependent.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1023,7 +1023,7 @@
 
 (subdir separate-empty
  (cram
-  (applies_to separate-empty)
+  (applies_to separate-empty.t)
   (alias output-tests)
   (deps
    %{bin:rocq}
@@ -1036,7 +1036,7 @@
 
 (subdir separate-functors
  (cram
-  (applies_to separate-functors)
+  (applies_to separate-functors.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1050,7 +1050,7 @@
 
 (subdir separate-inside
  (cram
-  (applies_to separate-inside)
+  (applies_to separate-inside.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1061,7 +1061,7 @@
 
 (subdir separate-keys
  (cram
-  (applies_to separate-keys)
+  (applies_to separate-keys.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1074,7 +1074,7 @@
 
 (subdir separate-kinds
  (cram
-  (applies_to separate-kinds)
+  (applies_to separate-kinds.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1086,7 +1086,7 @@
 
 (subdir separate-known
  (cram
-  (applies_to separate-known)
+  (applies_to separate-known.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1096,7 +1096,7 @@
 
 (subdir separate-members
  (cram
-  (applies_to separate-members)
+  (applies_to separate-members.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1109,7 +1109,7 @@
 
 (subdir separate-mentions
  (cram
-  (applies_to separate-mentions)
+  (applies_to separate-mentions.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1120,7 +1120,7 @@
 
 (subdir separate-modules
  (cram
-  (applies_to separate-modules)
+  (applies_to separate-modules.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1132,7 +1132,7 @@
 
 (subdir separate-naming
  (cram
-  (applies_to separate-naming)
+  (applies_to separate-naming.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1143,7 +1143,7 @@
 
 (subdir separate-number
  (cram
-  (applies_to separate-number)
+  (applies_to separate-number.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1154,7 +1154,7 @@
 
 (subdir separate-prefix
  (cram
-  (applies_to separate-prefix)
+  (applies_to separate-prefix.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1166,7 +1166,7 @@
 
 (subdir separate-primitives
  (cram
-  (applies_to separate-primitives)
+  (applies_to separate-primitives.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1176,7 +1176,7 @@
 
 (subdir separate-realisers
  (cram
-  (applies_to separate-realisers)
+  (applies_to separate-realisers.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1187,7 +1187,7 @@
 
 (subdir separate-results
  (cram
-  (applies_to separate-results)
+  (applies_to separate-results.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1198,7 +1198,7 @@
 
 (subdir separate-through
  (cram
-  (applies_to separate-through)
+  (applies_to separate-through.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1209,7 +1209,7 @@
 
 (subdir separate-types
  (cram
-  (applies_to separate-types)
+  (applies_to separate-types.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1222,7 +1222,7 @@
 
 (subdir separate
  (cram
-  (applies_to separate)
+  (applies_to separate.t)
   (alias output-tests)
   (deps
    ../observe.ts
@@ -1233,7 +1233,7 @@
 
 (subdir single
  (cram
-  (applies_to single)
+  (applies_to single.t)
   (alias output-tests)
   (deps
    ../observe.ts
