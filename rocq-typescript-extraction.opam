@@ -9,7 +9,7 @@ license: "ISC"
 homepage: "https://github.com/smorimoto/rocq-typescript-extraction"
 bug-reports: "https://github.com/smorimoto/rocq-typescript-extraction/issues"
 depends: [
-  "dune" {>= "3.24"}
+  "dune" {>= "3.25"}
   "ocaml" {>= "5.1"}
   "base" {>= "v0.17"}
   "stdio" {>= "v0.17"}
@@ -22,7 +22,7 @@ depends: [
   "rocq-runtime" {>= "9.3"}
   "rocq-core" {>= "9.3"}
   "rocq-stdlib" {with-test & >= "9.2"}
-  "ocamlformat" {with-dev-setup & = "0.29.0"}
+  "ocamlformat" {with-dev-setup & = "0.30.0"}
   "ocaml-lsp-server" {with-dev-setup}
   "ocaml-index" {with-dev-setup}
   "odoc" {with-doc}

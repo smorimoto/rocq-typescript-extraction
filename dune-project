@@ -1,4 +1,4 @@
-(lang dune 3.24)
+(lang dune 3.25)
 
 (using rocq 0.14)
 
@@ -54,6 +54,6 @@
   (ocamlformat
    (and
     :with-dev-setup
-    (= 0.29.0)))
+    (= 0.30.0)))
   (ocaml-lsp-server :with-dev-setup)
   (ocaml-index :with-dev-setup)))
